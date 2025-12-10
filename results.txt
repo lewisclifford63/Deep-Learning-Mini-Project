@@ -1,0 +1,35 @@
+=== Running experiment: adamw on cnn (fashion) ===
+lr=0.001, epochs=3
+Epoch 01 | train_loss=0.5369, acc=0.817 | test_loss=0.8302, acc=0.705
+Epoch 02 | train_loss=0.3388, acc=0.881 | test_loss=0.6855, acc=0.771
+Epoch 03 | train_loss=0.2892, acc=0.896 | test_loss=0.5539, acc=0.811
+
+=== Running experiment: adamw on resnet (fashion) ===
+lr=0.001, epochs=3
+Epoch 01 | train_loss=0.6451, acc=0.784 | test_loss=0.6941, acc=0.743
+Epoch 02 | train_loss=0.3824, acc=0.865 | test_loss=0.6282, acc=0.790
+Epoch 03 | train_loss=0.3185, acc=0.888 | test_loss=0.4207, acc=0.853
+
+=== Running experiment: lion on cnn (fashion) ===
+lr=0.0001, epochs=3
+Epoch 01 | train_loss=0.8514, acc=0.744 | test_loss=0.5200, acc=0.823
+Epoch 02 | train_loss=0.4190, acc=0.853 | test_loss=0.3999, acc=0.858
+Epoch 03 | train_loss=0.3293, acc=0.882 | test_loss=0.3589, acc=0.873
+
+=== Running experiment: lion on resnet (fashion) ===
+lr=0.0001, epochs=3
+Epoch 01 | train_loss=0.9401, acc=0.710 | test_loss=0.6635, acc=0.779
+Epoch 02 | train_loss=0.4921, acc=0.830 | test_loss=0.6314, acc=0.757
+Epoch 03 | train_loss=0.3640, acc=0.872 | test_loss=0.3948, acc=0.857
+
+=== Running experiment: adam_dadapted on cnn (fashion) ===
+lr=0.001, epochs=3
+Epoch 01 | train_loss=0.5105, acc=0.815 | test_loss=0.4513, acc=0.840
+Epoch 02 | train_loss=0.3064, acc=0.890 | test_loss=0.3681, acc=0.871
+Epoch 03 | train_loss=0.2647, acc=0.904 | test_loss=0.3967, acc=0.858
+
+=== Running experiment: adam_dadapted on resnet (fashion) ===
+lr=0.001, epochs=3
+Epoch 01 | train_loss=0.7387, acc=0.730 | test_loss=0.6431, acc=0.779
+Epoch 02 | train_loss=0.4184, acc=0.850 | test_loss=0.4458, acc=0.842
+Epoch 03 | train_loss=0.3418, acc=0.876 | test_loss=0.4489, acc=0.841
